@@ -1,4 +1,4 @@
-image: "buddyspencer/gickup:0.10.47@sha256:a0307e9c131b45b0d2039417f291b7ef44580d9d9e303bb5a6083aaf82691044"
+image: "buddyspencer/gickup:0.10.48@sha256:1126b58aa54f1815f95770e7f92da857377623cfb89593401cb15193014651cc"
 schedule: "0 0 * * Sun"
 persistence:
   enabled: false
