@@ -50,6 +50,10 @@ spec:
             {{ end }}
             {{- if .Values.secret.enabled }}
             - name: gickup-secret
+              {{- if .Values.secret.spec }}
+              {{- .Values.secret.spec | toYaml | nindent 14 }}
+              {{- else }}
               secret:
                 secretName: {{ .Values.secret.name }}
+              {{- end }}
             {{ end }}
